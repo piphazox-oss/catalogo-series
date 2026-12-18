@@ -13061,7 +13061,7 @@
                         "guid": "plex://episode/5d9c12987b5c2e001e6c916f",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 3/Boardwalk Empire S03E01 Resolution.mkv"
                         ],
@@ -13114,7 +13114,7 @@
                         "guid": "plex://episode/5d9c12987b5c2e001e6c916b",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 3/Boardwalk Empire S03E02 Spaghetti And Coffee.mkv"
                         ],
@@ -13167,7 +13167,7 @@
                         "guid": "plex://episode/5d9c12987b5c2e001e6c917f",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 3/Boardwalk Empire S03E03 Bone For Tuna.mkv"
                         ],
@@ -13220,7 +13220,7 @@
                         "guid": "plex://episode/5d9c12987b5c2e001e6c918b",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 3/Boardwalk Empire S03E04 Blue Bell Boy.mkv"
                         ],
@@ -13273,7 +13273,7 @@
                         "guid": "plex://episode/5d9c1298705e7a001e760e66",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 3/Boardwalk Empire S03E05 You D Be Surprised.mkv"
                         ],
@@ -13326,7 +13326,7 @@
                         "guid": "plex://episode/5d9c1298705e7a001e760e52",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 3/Boardwalk Empire S03E06 Ging Gang Goolie.mkv"
                         ],
@@ -13379,7 +13379,7 @@
                         "guid": "plex://episode/5d9c1298705e7a001e760e62",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 3/Boardwalk Empire S03E07 Sunday Best.mkv"
                         ],
@@ -13432,7 +13432,7 @@
                         "guid": "plex://episode/5d9c1298705e7a001e760e5e",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 3/Boardwalk Empire S03E08 The Pony.mkv"
                         ],
@@ -13485,7 +13485,7 @@
                         "guid": "plex://episode/5d9c1298705e7a001e760e72",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 3/Boardwalk Empire S03E09 The Milkmaid S Lot.mkv"
                         ],
@@ -13538,7 +13538,7 @@
                         "guid": "plex://episode/5d9c1298705e7a001e760e56",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 3/Boardwalk Empire S03E10 A Man A Plan.mkv"
                         ],
@@ -13591,7 +13591,7 @@
                         "guid": "plex://episode/5d9c1298705e7a001e760e6e",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 3/Boardwalk Empire S03E11 Two Impostors.mkv"
                         ],
@@ -13644,7 +13644,7 @@
                         "guid": "plex://episode/5d9c1298705e7a001e760e76",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 3/Boardwalk Empire S03E12 Margate Sands.mkv"
                         ],
@@ -14369,7 +14369,7 @@
                         "guid": "plex://episode/5d9c12981cae62001f77325d",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 5/Boardwalk Empire S05E01 Golden Days For Boys And Girls.mkv"
                         ],
@@ -14422,7 +14422,7 @@
                         "guid": "plex://episode/5d9c12982df347001e41dd73",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 5/Boardwalk Empire S05E02 The Good Listener.mkv"
                         ],
@@ -14475,7 +14475,7 @@
                         "guid": "plex://episode/5d9c12982df347001e41dd67",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 5/Boardwalk Empire S05E03 What Jesus Said.mkv"
                         ],
@@ -14528,7 +14528,7 @@
                         "guid": "plex://episode/5d9c12982df347001e41dd6b",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 5/Boardwalk Empire S05E04 Cuanto.mkv"
                         ],
@@ -14581,7 +14581,7 @@
                         "guid": "plex://episode/5d9c12982df347001e41dd7f",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 5/Boardwalk Empire S05E05 King Of Norway.mkv"
                         ],
@@ -14634,7 +14634,7 @@
                         "guid": "plex://episode/5d9c12982df347001e41dd6f",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 5/Boardwalk Empire S05E06 Devil You Know.mkv"
                         ],
@@ -14687,7 +14687,7 @@
                         "guid": "plex://episode/5d9c12982df347001e41dd77",
                         "hasCommercialMarker": false,
                         "hasCreditsMarker": true,
-                        "hasIntroMarker": false,
+                        "hasIntroMarker": true,
                         "locations": [
                             "/mnt/toshiba4tb/Series/Boardwalk Empire/Season 5/Boardwalk Empire S05E07 Friendless Child.mkv"
                         ],
