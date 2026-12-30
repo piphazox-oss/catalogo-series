@@ -125308,7 +125308,7 @@
                 "episodes": [
                     {
                         "addedAt": "2025-12-12T21:52:37",
-                        "audienceRating": 8.5,
+                        "audienceRating": 8.7,
                         "audienceRatingImage": "themoviedb://image.rating",
                         "contentRating": "TV-MA",
                         "duration": 721721,
@@ -125361,7 +125361,7 @@
                     },
                     {
                         "addedAt": "2025-12-12T21:52:37",
-                        "audienceRating": 7.6,
+                        "audienceRating": 7.8,
                         "audienceRatingImage": "themoviedb://image.rating",
                         "contentRating": "TV-MA",
                         "duration": 670253,
@@ -125414,7 +125414,7 @@
                     },
                     {
                         "addedAt": "2025-12-12T21:52:38",
-                        "audienceRating": 8.5,
+                        "audienceRating": 8.2,
                         "audienceRatingImage": "themoviedb://image.rating",
                         "contentRating": "TV-MA",
                         "duration": 669794,
@@ -125467,7 +125467,7 @@
                     },
                     {
                         "addedAt": "2025-12-12T21:52:38",
-                        "audienceRating": 8.7,
+                        "audienceRating": 8.3,
                         "audienceRatingImage": "themoviedb://image.rating",
                         "contentRating": "TV-MA",
                         "duration": 651651,
@@ -125573,7 +125573,7 @@
                     },
                     {
                         "addedAt": "2025-12-12T21:52:38",
-                        "audienceRating": 9.1,
+                        "audienceRating": 8.8,
                         "audienceRatingImage": "themoviedb://image.rating",
                         "contentRating": "TV-MA",
                         "duration": 664998,
@@ -125626,7 +125626,7 @@
                     },
                     {
                         "addedAt": "2025-12-12T21:52:38",
-                        "audienceRating": 8.8,
+                        "audienceRating": 8.5,
                         "audienceRatingImage": "themoviedb://image.rating",
                         "contentRating": "TV-MA",
                         "duration": 671922,
@@ -125679,7 +125679,7 @@
                     },
                     {
                         "addedAt": "2025-12-12T21:52:38",
-                        "audienceRating": 9.1,
+                        "audienceRating": 8.7,
                         "audienceRatingImage": "themoviedb://image.rating",
                         "contentRating": "TV-MA",
                         "duration": 676009,
@@ -125719,6 +125719,59 @@
                                 "bitrate": 8399,
                                 "container": "mkv",
                                 "duration": 676009,
+                                "hdr": false,
+                                "height": 1080,
+                                "isOptimizedVersion": false,
+                                "videoCodec": "h264",
+                                "videoFrameRate": "24p",
+                                "videoProfile": "high",
+                                "videoResolution": "1080",
+                                "width": 1920
+                            }
+                        ]
+                    },
+                    {
+                        "addedAt": "2026-12-30T00:15:42",
+                        "audienceRating": 8.1,
+                        "audienceRatingImage": "themoviedb://image.rating",
+                        "contentRating": "TV-MA",
+                        "duration": 684704,
+                        "durationHuman": "11 mins",
+                        "episodeNumber": 9,
+                        "grandparentGuid": "plex://show/606eec50beaa75002cc0a420",
+                        "grandparentRatingKey": 8959,
+                        "grandparentTitle": "Smiling Friends",
+                        "guid": "plex://episode/62dd9862f518c81f717b294b",
+                        "hasCommercialMarker": false,
+                        "hasCreditsMarker": true,
+                        "hasIntroMarker": false,
+                        "locations": [
+                            "/mnt/toshiba4tb/Series/Smiling Friends/Season 01/Smiling Friends S01E09 The Smiling Friends Go to Brazil 1080p AMZN WEB-DL DD 5 1 H 264-playWEB.mkv"
+                        ],
+                        "originallyAvailableAt": "2022-08-06",
+                        "parentGuid": "plex://season/61b8cf9d16077b23bead11fa",
+                        "parentRatingKey": 8978,
+                        "parentTitle": "Season 1",
+                        "parentYear": null,
+                        "rating": null,
+                        "ratingKey": 12127,
+                        "seasonEpisode": "s01e09",
+                        "seasonNumber": 1,
+                        "summary": "The Smiling Friends finally get to relax in a beautiful Brazilian beach town. Pim works on his novel, Charlie binges a load of torrent shows on his portable hard drive. Allan and Glep enjoy some long-awaited \"chill out\" time at the beach.",
+                        "title": "The Smiling Friends Go to Brazil!",
+                        "titleSort": "Smiling Friends Go to Brazil!",
+                        "type": "episode",
+                        "userRating": null,
+                        "year": 2022,
+                        "media": [
+                            {
+                                "aspectRatio": 1.78,
+                                "audioChannels": 6,
+                                "audioCodec": "eac3",
+                                "audioProfile": null,
+                                "bitrate": 3850,
+                                "container": "mkv",
+                                "duration": 684704,
                                 "hdr": false,
                                 "height": 1080,
                                 "isOptimizedVersion": false,
